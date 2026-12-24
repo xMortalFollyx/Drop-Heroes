@@ -1,0 +1,12 @@
+{
+  "id": "dropheroes.mod",
+  "name": "Dropnaut Heroes",
+  "author": "MortalFolly Gaming",
+  "version": "0.3.8",
+  "description": "Single-player campaign. 22 Dropnauts, four heroes, 25 missions across five hunts. Enable scripts, disable other roster mods and start a fresh campaign.",
+  "script": "main.js",
+  "preview": "preview.png"
+}
+
+
+
